@@ -6,16 +6,12 @@ import { PedidosModule } from './pedidos/pedidos.module';
 
 @Module({
   imports: [
-    TypeOrmModule.forRoot({
-      type: 'postgres',
-      host: 'localhost',
-      port: 5432,
-      username:'postgres',
-      password:'1234',
-      database:'pedidos-server',
-      autoLoadEntities: true,
-      synchronize: true, 
-    }),
+TypeOrmModule.forRoot({
+  type: 'postgres',
+  url: process.env.DATABASE_URL,  
+  autoLoadEntities: true,
+  synchronize: true,        
+}),
     PedidosModule,
 
 
