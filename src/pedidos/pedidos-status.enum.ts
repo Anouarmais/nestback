@@ -1,0 +1,6 @@
+export enum PedidosStatus{
+    EN_PROCESO = 'EN PROCESO',
+    EN_REPARTO='EN REPARTO',
+    ENTREGADO='ENTREGADO',
+    CANCELADO='CANCELADO'
+}
