@@ -1,7 +1,12 @@
 import { WebSocketGateway, WebSocketServer, OnGatewayInit } from '@nestjs/websockets';
 
 import { Server } from "socket.io"
-@WebSocketGateway({cors:true})
+@WebSocketGateway({
+  cors: {
+    origin: "https://www.kebabguadiaro.es",
+    methods: ["GET", "POST"]
+  }
+})
 
 export class PedidosGateway implements OnGatewayInit{
     @WebSocketServer()
